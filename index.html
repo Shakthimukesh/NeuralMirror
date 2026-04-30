@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuralMirror | Emotion Reactive Interface</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Load TensorFlow.js core -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <!-- Load BlazeFace model for fast face detection -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/blazeface"></script>
+    
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Generative Background Layer -->
+        <div id="particle-canvas" class="background-canvas"></div>
+
+        <div class="neural-interface">
+            <header>
+                <h1>Neural<span>Mirror</span></h1>
+                <p>Affective Computing Engine</p>
+            </header>
+
+            <div class="video-container">
+                <video id="video" autoplay muted playsinline></video>
+                <canvas id="overlay"></canvas>
+            </div>
+
+            <div class="status-panel">
+                <div class="status-item">State: <span id="model-status">Loading Model...</span></div>
+                <div class="status-item">Emotion: <span id="emotion-state" class="detected">Neutral</span></div>
+                <div class="status-item">Confidence: <span id="confidence-score">0%</span></div>
+            </div>
+            
+            <button id="toggleSpeech" class="btn">Enable Voice Echo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
